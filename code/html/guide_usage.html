@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            font-size: 15px;
+            line-height: 1.75;
+            color: #333;
+            margin: 0;
+            padding: 16px 20px 32px;
+            background: #fff;
+        }
+        h1 {
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 8px 0;
+            color: #0c1c72;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+            margin: 0 0 20px 0;
+        }
+        .section {
+            margin-bottom: 22px;
+        }
+        .section h2 {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+            color: #0063FA;
+            padding-left: 10px;
+            border-left: 3px solid #0063FA;
+        }
+        .section p {
+            margin: 0 0 8px 0;
+            color: #444;
+        }
+        ul, ol {
+            margin: 6px 0 8px 0;
+            padding-left: 22px;
+            color: #444;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .tip {
+            background: #F0F5FA;
+            border-radius: 8px;
+            padding: 12px 14px;
+            margin-top: 8px;
+            font-size: 14px;
+            color: #48495F;
+        }
+        .tip strong {
+            color: #0063FA;
+        }
+    </style>
+</head>
+<body>
+    <h1>码上取件助手 · 使用说明</h1>
+    <p class="subtitle">自动识别短信中的取件码、寄件码与外卖取餐码，集中管理，一键查看。</p>
+
+    <div class="section">
+        <h2>一、底部导航</h2>
+        <p>应用底部共有四个主页面：</p>
+        <ul>
+            <li><strong>快递</strong>：管理快递取件码与驿站寄件码。</li>
+            <li><strong>外卖</strong>：管理美团、饿了么、京东外卖等平台的取餐码。</li>
+            <li><strong>分析</strong>：查看取件/取餐数据统计与趋势图表。</li>
+            <li><strong>我的</strong>：版本更新、反馈、分享及协议入口。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>二、快递页</h2>
+        <p>顶部可在「取件码」与「寄件码」之间切换：</p>
+        <ul>
+            <li><strong>取件码</strong>：展示中通、圆通、菜鸟驿站、丰巢等快递/驿站短信中的待取包裹。</li>
+            <li><strong>寄件码</strong>：展示驿站寄件、上门取件等相关寄件信息。</li>
+        </ul>
+        <p><strong>日期筛选</strong>：支持今天、近两天、近三天、近五天、近七天、近 30 天，快速定位近期短信。</p>
+        <p><strong>状态筛选</strong>（取件码）：点击标题旁状态按钮，可切换「待取件 / 已取件」列表。</p>
+        <p><strong>列表操作</strong>：</p>
+        <ul>
+            <li>点击取件码可复制；点击整条可查看完整短信内容。</li>
+            <li>勾选右侧复选框，标记为「已取件」；支持「全部取件」一键标记。</li>
+            <li>点击「分享取件码」，将待取件码分享给他人。</li>
+        </ul>
+        <p><strong>右上角快捷入口</strong>：</p>
+        <ul>
+            <li><strong>身份码</strong>：跳转淘宝、菜鸟、拼多多等 App 的身份码页面。</li>
+            <li><strong>扫一扫</strong>：打开支付宝、微信、淘宝、美团等 App 的扫一扫功能。</li>
+        </ul>
+        <p><strong>手动添加</strong>：点击右下角黄色「+」按钮，可粘贴短信手动添加取件记录。</p>
+    </div>
+
+    <div class="section">
+        <h2>三、外卖页</h2>
+        <p>自动识别外卖平台短信中的取餐码，支持美团外卖、饿了么、京东外卖等平台。</p>
+        <ul>
+            <li>按日期筛选查看近期待取餐订单。</li>
+            <li>点击条目查看完整短信；勾选可标记「已取餐」。</li>
+            <li>新外卖短信到达后会自动刷新列表。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>四、分析页</h2>
+        <p>提供个人取件数据概览，支持「本周 / 本月 / 全部」三种统计周期：</p>
+        <ul>
+            <li><strong>总取件记录</strong>：分别统计快递与外卖数量。</li>
+            <li><strong>取件状态</strong>：已完成与待取件数量对比。</li>
+            <li><strong>滞留包裹</strong>：统计超过 5 天未取的快递订单（仅快递）。</li>
+            <li><strong>每日订单趋势</strong>：折线图展示快递与外卖每日变化。</li>
+            <li><strong>类型占比</strong>：饼图展示快递与外卖比例。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>五、我的页</h2>
+        <ul>
+            <li><strong>版本更新</strong>：检查并下载最新安装包。</li>
+            <li><strong>使用指南</strong>：查看本说明文档。</li>
+            <li><strong>应用反馈</strong>：提交问题或建议。</li>
+            <li><strong>分享 APP</strong>：将应用推荐给好友。</li>
+            <li><strong>用户协议 / 隐私政策</strong>：了解服务条款与隐私保护说明。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>六、桌面小组件</h2>
+        <p>长按桌面空白处 → 添加小组件 → 选择「码上取件助手」，即可在桌面直接查看待取件码，无需打开 App。</p>
+        <p>小组件支持勾选标记已取件，数据与 App 内同步更新。</p>
+    </div>
+
+    <div class="section">
+        <h2>七、权限说明</h2>
+        <p>首次使用需授权以下权限：</p>
+        <ul>
+            <li><strong>读取短信</strong>：用于自动识别快递、驿站、外卖相关短信中的取件码/取餐码。本应用仅解析相关短信，不会上传或泄露您的短信内容。</li>
+            <li><strong>通知权限</strong>（Android 13+）：用于版本更新等必要提醒。</li>
+        </ul>
+        <div class="tip">
+            <strong>温馨提示：</strong>部分设备（如小米、OPPO、vivo）需在「设置 → 应用 → 权限」中手动开启「短信」权限；若列表为空，请检查权限是否已授予。
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>八、常见问题</h2>
+        <ol>
+            <li><strong>为什么没有识别到取件码？</strong><br>请确认短信权限已开启；部分非标准格式短信可通过「手动添加」粘贴补充。</li>
+            <li><strong>取件码识别有误怎么办？</strong><br>可在「应用反馈」中提交样例短信，我们会持续优化识别规则。</li>
+            <li><strong>换机后数据会丢失吗？</strong><br>取件记录保存在本机，换机或卸载后需重新读取短信；建议重要取件码及时分享备份。</li>
+            <li><strong>扫一扫/身份码打不开？</strong><br>请先安装对应 App（如淘宝、支付宝、菜鸟等），并确认 App 为最新版本。</li>
+        </ol>
+    </div>
+</body>
+</html>
